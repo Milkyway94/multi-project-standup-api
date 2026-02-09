@@ -1,0 +1,34 @@
+# Public config for webform API
+# Only contains info needed for frontend
+
+bot:
+  token: "8305092853:AAFJEMce0TPjU2NTFcmLqbnlGJaXC-ZeU1Q"
+
+projects:
+  xlite:
+    name: "FS.XLite.Develop"
+    telegram:
+      chat_id: "-1003773551774"
+      topics:
+        daily_meeting: 7
+    form_fields:
+      - Name
+      - Date
+      - Yesterday
+      - Today
+      - OnTrack
+      - Blockers
+  
+  apecfinance:
+    name: "ApecFinance"
+    telegram:
+      chat_id: "-1003853347044"
+      topics:
+        daily_meeting: 2
+    form_fields:
+      - Name
+      - Date
+      - Yesterday
+      - Today
+      - OnTrack
+      - Blockers
